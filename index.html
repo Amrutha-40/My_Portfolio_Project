@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home | Thotapalli Joshna</title><meta name="description" content="Thotapalli Joshna: AI & Data Science student exploring backend development with Python, Flask and SQL.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/responsive.css">
+<style>/* inline copy of css/ so the design shows even if the css folder is missing */:root{--bg:#0a0a14;--card:#14141f;--line:#3b2a66;--p:#8b5cf6;--l:#c4b5fd;--t:#f5f5fa;--m:#b4b4c6;--r:18px}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--t);font:400 1.05rem/1.7 "DM Sans",system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+h1,h2,h3,.brand{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.15}
+h1{font-size:clamp(2.2rem,6vw,4rem)}h2{font-size:clamp(1.5rem,3.5vw,2.1rem);margin-bottom:1rem}h3{font-size:1.2rem;margin-bottom:.5rem}
+a{color:var(--l)}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--l);outline-offset:3px}
+main{flex:1}.wrap{max-width:1080px;margin:0 auto;padding:3rem 1.25rem}.page-head{padding-top:7rem}.lead{color:var(--m);max-width:68ch;margin-top:1rem}
+.bg-glow{position:fixed;inset:0;z-index:-1;background:radial-gradient(60% 50% at 20% 10%,#2a1458 0,transparent 70%),radial-gradient(50% 40% at 90% 80%,#1b2457 0,transparent 70%),var(--bg);background-size:140% 140%}
+.nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:.8rem 1.5rem;background:rgba(10,10,20,.65);backdrop-filter:blur(14px);border-bottom:1px solid rgba(139,92,246,.2)}
+.brand{font-size:1.3rem;color:var(--t);text-decoration:none;font-weight:700}.brand span{color:var(--p)}
+.nav ul{display:flex;gap:.3rem;list-style:none;padding:0}.nav li a{display:block;padding:.4rem .8rem;border-radius:99px;color:var(--m);text-decoration:none;font-size:.95rem;transition:.25s}
+.nav li a:hover,.nav li a[aria-current]{color:var(--t);background:rgba(139,92,246,.22)}.nav-toggle{display:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.4rem;transition:border-color .25s,box-shadow .25s;background-image:linear-gradient(145deg,rgba(139,92,246,.08),transparent)}
+.card:hover{border-color:var(--p);box-shadow:0 12px 40px rgba(139,92,246,.18)}.card p{color:var(--m)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}.grid.projects{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.btn{display:inline-block;padding:.7rem 1.3rem;border-radius:99px;border:1px solid var(--p);color:var(--t);text-decoration:none;background:transparent;font:500 1rem "DM Sans";cursor:pointer;transition:.25s}
+.btn:hover{background:rgba(139,92,246,.25)}.btn.primary{background:linear-gradient(135deg,#7c3aed,#a78bfa);border-color:transparent;color:#0a0a14}.btn.primary:hover{filter:brightness(1.12)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:.8rem 0}.chips li{padding:.25rem .8rem;border-radius:99px;background:rgba(167,139,250,.14);border:1px solid rgba(167,139,250,.35);font-size:.88rem;color:var(--l)}
+.feat{padding-left:1.1rem;color:var(--m)}.tag{color:var(--l);font-size:.85rem;font-weight:400}.note{color:var(--l);margin-top:1rem}
+.shot{aspect-ratio:16/9;display:grid;place-items:center;text-align:center;border:1px dashed var(--line);border-radius:12px;margin-bottom:1rem;color:var(--m);background:rgba(139,92,246,.06)}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:2rem;min-height:100vh;padding-top:6rem}
+.hello{color:var(--l);margin-bottom:.6rem}.tagline{font-size:1.25rem;margin:1rem 0 .4rem}.typing{color:var(--m)}.typing span{color:var(--l);font-weight:500}
+.caret{display:inline-block;width:2px;height:1.1em;background:var(--l);margin-left:3px;vertical-align:-.2em}.socials{display:flex;gap:1.2rem;margin-top:1.4rem}
+.timeline{border-left:2px solid var(--line);padding-left:1.6rem;margin-left:.5rem}.tl-item{display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;position:relative}
+.tl-item::before{content:"";position:absolute;left:-2.15rem;top:1.6rem;width:14px;height:14px;border-radius:50%;background:var(--p);box-shadow:0 0 0 5px rgba(139,92,246,.25)}
+.cgpa{--p:91.6;width:150px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:conic-gradient(#a78bfa calc(var(--p)*1%),#241a40 0)}
+.cgpa span{width:80%;aspect-ratio:1;border-radius:50%;background:var(--bg);display:grid;place-content:center;text-align:center;font-size:.8rem;color:var(--m)}.cgpa b{font:700 2rem "Space Grotesk";color:var(--t);display:block}
+.split{display:grid;grid-template-columns:1fr 1.4fr;gap:1.2rem}.info{list-style:none;padding:0;display:grid;gap:.7rem}
+form label{display:block;margin-bottom:1rem;color:var(--m);font-size:.95rem}
+input,textarea{width:100%;margin-top:.3rem;padding:.7rem .9rem;border-radius:12px;border:1px solid var(--line);background:#0d0d18;color:var(--t);font:inherit}
+input:focus,textarea:focus{border-color:var(--p)}input[aria-invalid=true],textarea[aria-invalid=true]{border-color:#f87171}.hp{position:absolute;left:-9999px}
+#form-status{margin-top:.8rem}#form-status.ok{color:#86efac}#form-status.err{color:#fca5a5}
+footer{text-align:center;padding:2rem 1rem;color:var(--m);font-size:.9rem;border-top:1px solid rgba(139,92,246,.15)}footer a{margin:0 .6rem}
+
+.shot-img{width:100%;height:auto;border-radius:12px;margin-bottom:1rem;display:block;border:1px solid var(--line)}
+.tl-item+.tl-item{margin-top:1.5rem}.cgpa b span{font-size:1rem}
+.msg{margin-bottom:1rem}.msg h3{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}.msg .meta{color:var(--m);font-size:.9rem}.msg p{white-space:pre-wrap;color:var(--t)}
+.admin-bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1.2rem}.login{max-width:420px}
+@keyframes drift{50%{background-position:100% 100%}}.bg-glow{animation:drift 22s ease-in-out infinite alternate}
+@keyframes spin{to{transform:rotateX(-20deg) rotateY(360deg)}}@keyframes bob{50%{transform:translateY(-18px)}}@keyframes blink{50%{opacity:0}}@keyframes ringspin{to{transform:rotateX(70deg) rotateZ(360deg)}}
+.scene{position:relative;height:380px;perspective:900px;display:grid;place-items:center}
+.cube{--s:130px;width:var(--s);height:var(--s);position:relative;transform-style:preserve-3d;transform:rotateX(-20deg) rotateY(0);animation:spin 18s linear infinite}
+.cube b{position:absolute;inset:0;display:grid;place-items:center;font:700 1.3rem "Space Grotesk";color:var(--l);background:rgba(139,92,246,.14);border:1px solid rgba(196,181,253,.6);backdrop-filter:blur(4px)}
+.cube b:nth-child(1){transform:translateZ(65px)}.cube b:nth-child(2){transform:rotateY(90deg) translateZ(65px)}.cube b:nth-child(3){transform:rotateY(180deg) translateZ(65px)}
+.cube b:nth-child(4){transform:rotateY(-90deg) translateZ(65px)}.cube b:nth-child(5){transform:rotateX(90deg) translateZ(65px)}.cube b:nth-child(6){transform:rotateX(-90deg) translateZ(65px)}
+.ring{position:absolute;border:1px solid rgba(167,139,250,.5);border-radius:50%;transform:rotateX(70deg);animation:ringspin 14s linear infinite}.r1{width:300px;height:300px}.r2{width:380px;height:380px;animation-duration:22s;animation-direction:reverse}
+.orb{position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 30%,#c4b5fd,#7c3aed);animation:bob 6s ease-in-out infinite}
+.o1{width:26px;height:26px;top:10%;left:12%}.o2{width:16px;height:16px;bottom:14%;right:14%;animation-delay:-2s}.o3{width:36px;height:36px;top:62%;left:4%;animation-delay:-4s;opacity:.7}
+.caret{animation:blink 1s steps(1) infinite}
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.js .reveal.in{opacity:1;transform:none}
+.card.tilt{transform:perspective(800px) rotateX(var(--rx,0)) rotateY(var(--ry,0));will-change:transform}
+body{animation:pagein .45s ease}@keyframes pagein{from{opacity:0}}
+.cursor-glow{position:fixed;width:320px;height:320px;margin:-160px 0 0 -160px;border-radius:50%;pointer-events:none;z-index:-1;background:radial-gradient(circle,rgba(139,92,246,.18),transparent 65%);transition:transform .15s}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none}.cursor-glow{display:none}}
+@media (max-width:900px){.hero{grid-template-columns:1fr;min-height:auto;padding-top:6rem}.scene{height:300px;transform:scale(.85)}.split{grid-template-columns:1fr}}
+@media (max-width:860px){.nav-toggle{display:block;background:none;border:0;padding:.6rem;cursor:pointer}.nav-toggle span{display:block;width:22px;height:2px;background:var(--t);margin:5px 0}
+.nav nav{position:absolute;top:100%;left:0;right:0;background:rgba(10,10,20,.96);display:none;padding:.6rem 1rem 1rem}.nav nav.open{display:block}.nav ul{flex-direction:column}}
+@media (max-width:540px){.tl-item{grid-template-columns:1fr}.cgpa{width:130px}.wrap{padding:2.2rem 1rem}.btn{width:100%;text-align:center}}
+@media (hover:none){.card.tilt{transform:none!important}.cursor-glow{display:none}}
+</style></head><body>
+<div class="bg-glow" aria-hidden="true"></div><div class="cursor-glow" aria-hidden="true"></div>
+<header class="nav"><a class="brand" href="index.html">Joshna<span>.</span></a>
+<button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+<nav aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="about.html">About</a></li><li><a href="skills.html">Skills</a></li><li><a href="projects.html">Projects</a></li><li><a href="education.html">Education</a></li><li><a href="certifications.html">Certifications</a></li><li><a href="contact.html">Contact</a></li></ul></nav></header>
+<main id="main">
+<section class="hero wrap"><div class="hero-text">
+<p class="hello">Hi, I'm Thotapalli Joshna</p>
+<h1>AI &amp; Data Science Student</h1>
+<p class="tagline">Curious Mind. Creative Builder. Lifelong Learner.</p>
+<p class="typing">Exploring <span id="typed" data-words='["Backend Development","Flask &amp; APIs","SQLite &amp; SQL","Real-world Projects"]'>Backend Development</span><i class="caret"></i></p>
+<div class="btns"><a class="btn primary" href="projects.html">Explore Projects</a><a class="btn" href="contact.html">Contact Me</a></div>
+<p class="socials"><a href="https://github.com/Amrutha-40" rel="noopener">GitHub</a><a href="https://www.linkedin.com/JOSHNA%20THOTAPALLI" rel="noopener">LinkedIn</a></p></div>
+<div class="scene" aria-hidden="true"><div class="cube"><b>API</b><b>SQL</b><b>Py</b><b>Git</b><b>Flask</b><b>AI</b></div><i class="ring r1"></i><i class="ring r2"></i><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i></div></section></main>
+<footer><p>© 2026 Thotapalli Joshna · S.R.K.R Engineering College, Bhimavaram</p>
+<p><a href="https://github.com/Amrutha-40" rel="noopener">GitHub</a> <a href="https://www.linkedin.com/JOSHNA%20THOTAPALLI" rel="noopener">LinkedIn</a> <a href="mailto:tjoshna12@gmail.com">Email</a></p></footer>
+<script src="js/script.js"></script><script src="js/animations.js"></script>
+</body></html>
